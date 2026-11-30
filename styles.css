@@ -362,6 +362,7 @@ dd { color: var(--muted); }
 .key { display: inline-block; width: .8rem; height: .8rem; border-radius: .15rem; }
 .key-ai { background: #d5e2f7; border: 1px solid var(--blue-light); }
 .key-me { margin-left: .5rem; background: var(--blue); }
+.day-cap { margin-top: .15rem; color: var(--blue); font-size: .8125rem; font-weight: 700; }
 .day-note { margin-top: .6rem; color: var(--muted); font-size: .9rem; }
 
 /* report replica */
