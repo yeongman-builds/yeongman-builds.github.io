@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>서진 · 쉬는 중</title>
+<style>
+  :root { --bg:#0e1420; --ink:#c9d4e8; --dim:#5b6b86; --a:#8fa9d8; --b:#5d7fc0; --c:#3c5a96; }
+  * { box-sizing:border-box; margin:0; }
+  html,body { height:100%; }
+  body {
+    display:grid; place-items:center; overflow:hidden;
+    background: radial-gradient(ellipse at 50% 60%, #162036 0%, var(--bg) 65%);
+    color:var(--ink); font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  }
+  .stage { position:relative; width:min(62vmin,520px); aspect-ratio:1; display:grid; place-items:center; }
+  svg { width:100%; height:100%; overflow:visible; }
+  .float { animation: float 6s ease-in-out infinite; transform-origin: 50% 50%; }
+  .shadow { animation: shadow 6s ease-in-out infinite; transform-origin: 200px 318px; }
+  .ring { fill:none; stroke:var(--b); stroke-width:1; opacity:.0; animation: ring 6s ease-out infinite; transform-origin:200px 318px; }
+  .ring.r2 { animation-delay:3s; }
+  .dot { fill:var(--a); animation: blink 3s ease-in-out infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+  @keyframes shadow { 0%,100% { transform: scale(1); opacity:.55; } 50% { transform: scale(.82); opacity:.3; } }
+  @keyframes ring { 0% { transform: scale(.5); opacity:.45; } 100% { transform: scale(1.6); opacity:0; } }
+  @keyframes blink { 0%,100% { opacity:.25; } 50% { opacity:1; } }
+  .meta { position:fixed; left:0; right:0; bottom:7vh; display:grid; justify-items:center; gap:.5rem; }
+  .status { display:flex; align-items:center; gap:.6rem; font-size:.85rem; letter-spacing:.18em; color:var(--ink); }
+  .status i { width:.45rem; height:.45rem; border-radius:50%; background:var(--a); animation: blink 3s ease-in-out infinite; }
+  .clock { font-size:.75rem; letter-spacing:.2em; color:var(--dim); }
+  @media (prefers-reduced-motion: reduce) { * { animation:none !important; } }
+</style>
+</head>
+<body>
+  <div class="stage" aria-hidden="true">
+    <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#000" stop-opacity=".7"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="top" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a7bde6"/><stop offset="1" stop-color="#8fa9d8"/></linearGradient>
+      </defs>
+      <!-- base plate -->
+      <path d="M200 268 300 318 200 368 100 318Z" fill="#141d2f" stroke="#24324f"/>
+      <ellipse class="shadow" cx="200" cy="318" rx="62" ry="22" fill="url(#sh)"/>
+      <ellipse class="ring" cx="200" cy="318" rx="70" ry="35"/>
+      <ellipse class="ring r2" cx="200" cy="318" rx="70" ry="35"/>
+      <!-- floating cube -->
+      <g class="float">
+        <path d="M200 120 270 160 200 200 130 160Z" fill="url(#top)"/>
+        <path d="M130 160v80l70 40v-80Z" fill="var(--b)"/>
+        <path d="M270 160v80l-70 40v-80Z" fill="var(--c)"/>
+        <path d="M200 120 270 160 200 200 130 160Z M130 160v80l70 40 70-40v-80" fill="none" stroke="#d9e3f5" stroke-opacity=".35" stroke-width="1"/>
+        <!-- small closed-eye mark on the front-left face -->
+        <path d="M152 214q8 5 16 0 M176 226q8 5 16 0" fill="none" stroke="#e8eefb" stroke-opacity=".75" stroke-width="2" stroke-linecap="round"/>
+        <circle class="dot" cx="236" cy="226" r="3"/>
+      </g>
+    </svg>
+  </div>
+  <div class="meta">
+    <p class="status"><i></i>SEOJIN · RESTING</p>
+    <p class="clock" id="clock">--:--</p>
+  </div>
+<script>
+  const el = document.getElementById('clock');
+  const tick = () => { const d = new Date(); el.textContent = d.toLocaleTimeString('ko-KR',{hour:'2-digit',minute:'2-digit',hour12:false}); };
+  tick(); setInterval(tick, 10000);
+</script>
+</body>
+</html>
