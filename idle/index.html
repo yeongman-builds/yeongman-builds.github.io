@@ -30,6 +30,8 @@
   .status i { width:.45rem; height:.45rem; border-radius:50%; background:var(--a); animation: blink 3s ease-in-out infinite; }
   .mem { font-size:.72rem; letter-spacing:.2em; color:var(--a); opacity:.8; }
   .mem.low { color:#e7a38c; }
+  .health { font-size:.68rem; letter-spacing:.2em; color:#8fb9a0; opacity:.8; }
+  .health.stale { color:#e7a38c; opacity:1; }
   .clock { font-size:.75rem; letter-spacing:.2em; color:var(--dim); }
   body::after {
     content:""; position:fixed; inset:10px; border-radius:10px; pointer-events:none;
@@ -71,6 +73,7 @@
     <p class="status"><i></i>SEOJIN · RESTING</p>
     <p class="clock" id="clock">--:--</p>
     <p class="mem" id="mem" hidden></p>
+    <p class="health" id="health" hidden></p>
   </div>
 <script>
   const el = document.getElementById('clock');
@@ -88,6 +91,20 @@
     } catch (e) { mem.hidden = true; }
   };
   pull(); setInterval(pull, 10000);
+  const hl = document.getElementById('health');
+  const pullHealth = async () => {
+    try {
+      const r = await fetch('http://127.0.0.1:48123/health.json', { cache: 'no-store' });
+      const j = await r.json();
+      const st = Array.isArray(j.stale) ? j.stale.slice() : [];
+      const t = Date.parse(j.at);
+      if (!isNaN(t) && Date.now() - t > 70 * 60000) st.unshift({ name: 'checker' });
+      if (st.length === 0) { hl.textContent = 'ALL OK'; hl.classList.remove('stale'); }
+      else { hl.textContent = st.length + ' STALE · ' + st.map(x => x.name).join(' · '); hl.classList.add('stale'); }
+      hl.hidden = false;
+    } catch (e) { hl.hidden = true; }
+  };
+  pullHealth(); setInterval(pullHealth, 60000);
 </script>
 </body>
 </html>
