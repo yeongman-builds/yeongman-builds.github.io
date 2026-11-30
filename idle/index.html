@@ -96,7 +96,9 @@
     try {
       const r = await fetch('http://127.0.0.1:48123/health.json', { cache: 'no-store' });
       const j = await r.json();
-      const st = Array.isArray(j.stale) ? j.stale : [];
+      const st = Array.isArray(j.stale) ? j.stale.slice() : [];
+      const t = Date.parse(j.at);
+      if (!isNaN(t) && Date.now() - t > 70 * 60000) st.unshift({ name: 'checker' });
       if (st.length === 0) { hl.textContent = 'ALL OK'; hl.classList.remove('stale'); }
       else { hl.textContent = st.length + ' STALE · ' + st.map(x => x.name).join(' · '); hl.classList.add('stale'); }
       hl.hidden = false;
