@@ -10,20 +10,20 @@
 <body>
   <header class="masthead shell">
     <span class="name"><span>~/</span>yeongman-builds</span>
-    <span class="branch" aria-label="브랜치 main">main</span>
     <nav class="nav" aria-label="바로가기">
-      <a href="#case">#case</a>
-      <a href="#contests">#contests</a>
-      <a href="#team">#team</a>
-      <a href="#contact">#contact</a>
+      <a href="#case">사례</a>
+      <a href="#contests">대회</a>
+      <a href="#proposal">제안</a>
+      <a href="#team">AI 활용</a>
+      <a href="#contact">연락</a>
     </nav>
   </header>
 
   <main class="shell">
     <section class="hero" aria-labelledby="intro">
       <p class="eyebrow"><span class="comment-mark" aria-hidden="true">//</span> 외식 매장 운영 약 5년 · AI로 일을 바꾸는 매니저</p>
-      <p class="open"><span class="dot" aria-hidden="true"></span>open_to_work · 외식 운영 · AI 서비스·대회 운영</p>
-      <h1 id="intro">매장 보고는 자동으로, 최종 판단은 사람이</h1>
+      <p class="open"><span class="dot" aria-hidden="true"></span>새 자리를 찾고 있어요 · 외식 운영 · AI 서비스·대회 운영</p>
+      <h1 id="intro">매장 보고는 자동으로,<br>최종 판단은 사람이</h1>
       <p class="hero-summary">POS 자료 수집부터 보고 초안까지 자동화 흐름을 설계했습니다. AI가 누락·불일치를 먼저 찾고, 원자료와 대조한 최종 확인은 제가 했습니다.</p>
       <ul class="proof" aria-label="확인할 수 있는 기록">
         <li>매장 마감 보고에 자동화 흐름 실제 사용</li>
@@ -44,7 +44,7 @@
 <span class="ps">$</span> cat profile.json
 {
   <span class="k">"role"</span>: <span class="s">"외식 매장 운영 매니저"</span>,
-  <span class="k">"years"</span>: <span class="n">5</span>, <span class="c">// 약 5년</span>
+  <span class="k">"years"</span>: <span class="s">"약 5년"</span>,
   <span class="k">"stack"</span>: [<span class="s">"Claude"</span>, <span class="s">"Codex"</span>,
             <span class="s">"ChatGPT"</span>, <span class="s">"Notion"</span>],
   <span class="k">"rule"</span>: <span class="s">"숫자는 원자료 그대로"</span>,
@@ -129,29 +129,10 @@
       <p class="gate">일이 있을 때만 AI를 부르고, 자료가 낡으면 다시 확인한다.</p>
     </section>
 
-    <section class="section" aria-labelledby="projects-title">
-      <h2 id="projects-title">다른 작업</h2>
-      <dl class="projects">
-        <div><dt>3D 상태판</dt><dd>노트북에서 도는 자동화가 지금 어느 단계인지 3D 블록으로 보여 주는 한 장 화면. 값은 원자료 그대로, 없으면 비워 둡니다.</dd></div>
-        <div><dt>AI 회의실</dt><dd>두 AI가 번갈아 의견을 내는 실험. 실제 결정에 도움이 적어 정리했습니다.</dd></div>
-      </dl>
-    </section>
-
-    <section class="section" id="team" aria-labelledby="team-title">
-      <h2 id="team-title">AI 팀을 나눠 쓰는 법</h2>
-      <p class="lead">한 AI에 다 맡기지 않고, 역할을 나눠 서로 확인하게 합니다.</p>
-      <ol class="team">
-        <li><span class="team-role">설계·판단</span><strong>Claude</strong><span>제가 정한 목표를 작업 지시로 정리하고, 다른 AI가 할 일을 나눕니다.</span></li>
-        <li><span class="team-role">두 번째 의견</span><strong>ChatGPT</strong><span>약점·빠진 것·반대 의견을 찾는 2차 검증을 맡습니다.</span></li>
-        <li><span class="team-role">실행</span><strong>노트북의 Claude Code</strong><span>파일 정리, 자료 수집, 영상 편집처럼 컴퓨터에서 직접 손이 가는 일을 합니다.</span></li>
-        <li class="team-me"><span class="team-role">최종 결정</span><strong>나</strong><span>결과를 보고 고칠지, 올릴지, 멈출지를 정합니다.</span></li>
-      </ol>
-    </section>
-
     <section class="section" id="contests" aria-labelledby="record-title">
       <p class="eyebrow"><span class="idx">02</span> 대회 · 공모전</p>
       <h2 id="record-title"><code class="file">contests.log</code> 기록</h2>
-      <p class="lead">혼자, 온라인으로 낼 수 있는 대회부터 직접 제출하고 있습니다. 결과는 나오는 대로 고칩니다.</p>
+      <p class="lead">혼자 온라인으로 참가할 수 있는 대회부터 출품하고 있습니다. 결과가 발표되는 대로 기록을 업데이트합니다.</p>
       <ol class="log">
         <li>
           <time datetime="2026-12-06">2026-12-06</time>
@@ -181,12 +162,74 @@
           <time datetime="2026-11">2026-11</time>
           <span class="tag tag-ok">top 10%</span>
           <strong>AX인재전쟁 W01 (삼일PwC 회차)</strong>
-          <span>참가자 2,916명 중 상위 10% · 면접 대상(상위 40명)에는 들지 못함 · <a href="https://axacademy.ai/axwar/cert/IwlAKic3lLHv-gl4R0S2h9uv" target="_blank" rel="noopener">인증서 보기 ↗</a></span>
+          <span>온라인 과제 제출 · 참가자 2,916명 중 상위 10% · 면접 대상(상위 40명)에는 들지 못함 · <a href="https://axacademy.ai/axwar/cert/IwlAKic3lLHv-gl4R0S2h9uv" target="_blank" rel="noopener">인증서 보기 ↗</a></span>
           <a class="cert-thumb" href="https://axacademy.ai/axwar/cert/IwlAKic3lLHv-gl4R0S2h9uv" target="_blank" rel="noopener"><img src="assets/ax-top10-thumb.jpg" alt="AX인재전쟁 온라인 1회차 상위 10% 인증서" width="240" height="300" loading="lazy"></a>
         </li>
       </ol>
-      <p class="day-note">대회마다 접수 방식이 달라, 제출 직후 완료 화면 문구와 접수번호를 캘린더에 남겨 두고 마감 전에 다시 확인합니다.</p>
+      <p class="day-note">대회마다 접수 방식이 달라, 제출 직후 완료 화면의 문구를 캘린더에 기록하고(접수번호가 발급되면 함께) 마감 전에 다시 확인합니다.</p>
     </section>
+    <section class="section" id="proposal" aria-labelledby="proposal-title">
+      <p class="eyebrow"><span class="idx">03</span> 개인 제안</p>
+      <h2 id="proposal-title">참가자가 제출 완료를 확신할 수 있는 대회 플랫폼</h2>
+      <p class="lead">2026년 11~12월에 대회·공모전 5곳에 6편을 내며 겪은 일을 바탕으로 쓴 개인 제안입니다. 직접 운영하거나 구현해 본 것은 아닙니다.</p>
+      <div class="prop-grid">
+        <div class="prop-box">
+          <h3>겪은 것</h3>
+          <ul>
+            <li>네이버 폼, 구글 폼, 전용 접수 사이트, 게시판 비밀글 등 대회마다 접수 방식이 달랐습니다.</li>
+            <li>어떤 곳은 접수번호가 나왔고, 어떤 곳은 「제출되었습니다」 한 줄만 남았습니다.</li>
+            <li>마감 전에 고칠 수 있는지에 대한 안내도 대회마다 달랐습니다.</li>
+            <li>한 대회는 「플랫폼 안에서 만든 영상만 출품 가능」이라는 조건이 있어 이번에는 넘겼습니다.</li>
+          </ul>
+        </div>
+        <div class="prop-box">
+          <h3>제가 대처한 방법</h3>
+          <ul>
+            <li>제출 직후 완료 화면의 문구를 캘린더에 적고, 접수번호가 발급되면 함께 기록했습니다.</li>
+            <li>마감 전에 그 기록으로 한 번 더 확인했습니다.</li>
+            <li>참가 조건(개인·팀, 온라인·현장, 제작 방식)을 먼저 읽고 낼지 정했습니다.</li>
+          </ul>
+        </div>
+      </div>
+      <ol class="prop-list">
+        <li><strong>제출 상태 3단계</strong><span>임시 저장 · 제출 완료 · 수정 완료를 다른 색과 글자로 구분</span></li>
+        <li><strong>접수 확인 메일</strong><span>접수번호, 최종 제출 시각, 올린 파일 이름을 한 번에</span></li>
+        <li><strong>지금 유효한 제출본</strong><span>여러 번 고쳤을 때 심사 대상 제출본을 표시</span></li>
+        <li><strong>첫 화면 조건 요약</strong><span>개인·팀, 외부 제작 허용, 파일 형식·길이, 마감 시각을 카드 한 장에</span></li>
+      </ol>
+      <figure class="receipt">
+        <figcaption>가상 화면 예시 · 실제 서비스 화면이 아닙니다</figcaption>
+        <div class="receipt-card">
+          <p class="receipt-head"><span class="tag tag-ok">제출 완료</span><span>접수번호 EX-0000</span></p>
+          <dl>
+            <div><dt>최종 제출</dt><dd>2099-01-01 23:41</dd></div>
+            <div><dt>심사 대상 제출본</dt><dd>3번째 제출본</dd></div>
+            <div><dt>올린 파일</dt><dd>proposal_v3.pdf</dd></div>
+            <div><dt>마감까지</dt><dd>수정 가능 · 18분 남음</dd></div>
+          </dl>
+        </div>
+      </figure>
+      <p class="day-note">참가자의 제출 여부에 대한 불안과 운영진이 받는 반복적인 접수 확인 문의가 줄어들 것으로 기대합니다.</p>
+    </section>
+    <section class="section" aria-labelledby="projects-title">
+      <h2 id="projects-title">다른 작업</h2>
+      <dl class="projects">
+        <div><dt>3D 상태판</dt><dd>노트북에서 도는 자동화가 지금 어느 단계인지 3D 블록으로 보여 주는 한 장 화면. 값은 원자료 그대로, 없으면 비워 둡니다.</dd></div>
+        <div><dt>AI 회의실</dt><dd>두 AI가 번갈아 의견을 내는 실험. 실제 결정에 도움이 적어 정리했습니다.</dd></div>
+      </dl>
+    </section>
+
+    <section class="section" id="team" aria-labelledby="team-title">
+      <h2 id="team-title">AI 활용과 검증 방식</h2>
+      <p class="lead">한 AI에 다 맡기지 않고, 역할을 나눠 서로 확인하게 합니다.</p>
+      <ol class="team">
+        <li><span class="team-role">설계·판단</span><strong>Claude</strong><span>제가 정한 목표를 작업 지시로 정리하고, 다른 AI가 할 일을 나눕니다.</span></li>
+        <li><span class="team-role">두 번째 의견</span><strong>ChatGPT</strong><span>약점·빠진 것·반대 의견을 찾는 2차 검증을 맡습니다.</span></li>
+        <li><span class="team-role">실행</span><strong>노트북의 Claude Code</strong><span>파일 정리, 자료 수집, 영상 편집처럼 컴퓨터에서 직접 손이 가는 일을 합니다.</span></li>
+        <li class="team-me"><span class="team-role">최종 결정</span><strong>나</strong><span>결과를 보고 고칠지, 올릴지, 멈출지를 정합니다.</span></li>
+      </ol>
+    </section>
+
 
     <section class="section" aria-labelledby="division-title">
       <h2 id="division-title">내가 한 일 / AI가 한 일</h2>

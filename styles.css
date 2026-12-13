@@ -468,3 +468,32 @@ dd { color: var(--muted); }
 }
 .open { border-radius: .8rem; }
 .log .cert-thumb { width: min(150px, 100%); }
+/* codex review 12/13 */
+.section, #contact { scroll-margin-top: 5rem; }
+.term .c { color: #5f6b80; }
+/* design pass 12/13: calmer depth, proposal */
+:root {
+  --lift: 0 1px 2px rgba(27,35,51,.05);
+  --lift-hover: 0 4px 12px -4px rgba(31,79,168,.18);
+}
+.team li:hover, .side:hover, .stairs li:hover, .flow:hover { transform: none; box-shadow: var(--lift); }
+.paper::before, .paper::after { display: none; }
+.prop-grid { display: grid; gap: .75rem; }
+.prop-box { padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: .55rem; background: var(--surface); }
+.prop-box ul { margin: .5rem 0 0; padding-inline-start: 1.1rem; color: var(--muted); font-size: .92rem; }
+.prop-box li::marker { color: var(--blue); }
+.prop-list { display: grid; gap: .5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; counter-reset: p; }
+.prop-list li { display: grid; gap: .1rem; padding: .75rem 1rem .75rem 3rem; position: relative; border: 1px solid var(--line); border-radius: .55rem; background: var(--background); counter-increment: p; }
+.prop-list li::before { position: absolute; left: 1rem; top: .8rem; content: counter(p, decimal-leading-zero); color: var(--blue); font-family: var(--mono); font-size: .8rem; font-weight: 700; }
+.prop-list span { color: var(--muted); font-size: .9rem; }
+.receipt { width: min(100%, 22rem); margin: 1.5rem 0 0; }
+.receipt figcaption { margin-bottom: .5rem; color: var(--blue); font-size: .8125rem; font-weight: 700; }
+.receipt-card { padding: .9rem 1rem; border: 1px solid var(--blue-light); border-radius: .55rem; background: var(--background); }
+.receipt-head { display: flex; justify-content: space-between; align-items: center; padding-bottom: .5rem; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: .8rem; color: var(--blue-dark); }
+.receipt dl > div { display: flex; justify-content: space-between; gap: 1rem; padding-block: .4rem; border-bottom: 1px dashed var(--line); }
+.receipt dl > div:last-child { border-bottom: 0; }
+.receipt dt { color: var(--muted); font-weight: 400; font-size: .85rem; }
+.receipt dd { color: var(--text); font-family: var(--mono); font-size: .82rem; text-align: right; }
+.nav { font-family: inherit; font-weight: 600; }
+.open { font-family: inherit; }
+@media (min-width: 43rem) { .prop-grid { grid-template-columns: 1fr 1fr; } }
