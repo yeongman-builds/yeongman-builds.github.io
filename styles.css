@@ -468,3 +468,6 @@ dd { color: var(--muted); }
 }
 .open { border-radius: .8rem; }
 .log .cert-thumb { width: min(150px, 100%); }
+/* codex review 12/13 */
+.section, #contact { scroll-margin-top: 5rem; }
+.term .c { color: #5f6b80; }
