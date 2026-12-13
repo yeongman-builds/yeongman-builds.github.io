@@ -10,19 +10,25 @@
 <body>
   <header class="masthead shell">
     <span class="name"><span>~/</span>yeongman-builds</span>
-    <span class="role">외식 매장 운영 · AI 업무 개선</span>
+    <span class="branch" aria-label="브랜치 main">main</span>
+    <nav class="nav" aria-label="바로가기">
+      <a href="#case">#case</a>
+      <a href="#contests">#contests</a>
+      <a href="#team">#team</a>
+      <a href="#contact">#contact</a>
+    </nav>
   </header>
 
   <main class="shell">
     <section class="hero" aria-labelledby="intro">
       <p class="eyebrow"><span class="comment-mark" aria-hidden="true">//</span> 외식 매장 운영 약 5년 · AI로 일을 바꾸는 매니저</p>
-      <p class="open"><span class="dot" aria-hidden="true"></span>새 자리를 찾고 있어요 · 외식 운영 관리, 운영기획·AI 업무 개선</p>
+      <p class="open"><span class="dot" aria-hidden="true"></span>open_to_work · 외식 운영 · AI 서비스·대회 운영</p>
       <h1 id="intro">매장 보고는 자동으로, 최종 판단은 사람이</h1>
       <p class="hero-summary">POS 자료 수집부터 보고 초안까지 자동화 흐름을 설계했습니다. AI가 누락·불일치를 먼저 찾고, 원자료와 대조한 최종 확인은 제가 했습니다.</p>
       <ul class="proof" aria-label="확인할 수 있는 기록">
         <li>매장 마감 보고에 자동화 흐름 실제 사용</li>
         <li>AX인재전쟁 상위 10%</li>
-        <li>AI 광고 공모전 출품</li>
+        <li>2026.11~12 대회·공모전 5곳 · 6편 제출</li>
       </ul>
       <div class="actions">
         <a class="button" href="#case">대표 사례 보기 <span aria-hidden="true">↓</span></a>
@@ -31,24 +37,25 @@
       <div class="pdfs" aria-label="PDF 포트폴리오">
         <a class="pdf" href="portfolio.pdf" target="_blank" rel="noopener"><span class="pdf-tag">PDF</span><strong>포트폴리오 전체 보기</strong><span>현장 결과 → 경력 → AI 자동화 → 대회 작품 · 7쪽</span></a>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <svg viewBox="0 0 280 270" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M35 73 105 33 175 73 105 113Z" fill="#eaf1fc" stroke="#9db3d8"/>
-          <path d="M35 73v16l70 40 70-40V73M105 113v16" stroke="#9db3d8"/>
-          <path d="m62 73 43-24 43 24-43 24Z" stroke="#2f63c9"/>
-          <path d="M105 129v36l53 30" stroke="#9db3d8" stroke-dasharray="4 5"/>
-          <path d="m106 196 70-40 70 40-70 40Z" fill="#2f63c9" stroke="#1f4fa8"/>
-          <path d="M106 196v16l70 40 70-40v-16m-70 40v16" stroke="#1f4fa8"/>
-          <path d="m159 195 13 8 24-14" stroke="#ffffff" stroke-width="2"/>
-          <path d="m175 89 38 22v45m-178-67v72l51 29" stroke="#9db3d8" stroke-dasharray="4 5"/>
-          <circle cx="213" cy="156" r="3" fill="#9db3d8"/>
-          <circle cx="86" cy="190" r="3" fill="#9db3d8"/>
-        </svg>
-      </div>
+      <figure class="term" aria-label="터미널로 보는 자기소개">
+        <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i><span>yeongman@builds: ~</span></div>
+<pre class="term-body"><code><span class="ps">$</span> whoami
+<span class="out">yeongman-park</span>
+<span class="ps">$</span> cat profile.json
+{
+  <span class="k">"role"</span>: <span class="s">"외식 매장 운영 매니저"</span>,
+  <span class="k">"years"</span>: <span class="n">5</span>, <span class="c">// 약 5년</span>
+  <span class="k">"stack"</span>: [<span class="s">"Claude"</span>, <span class="s">"Codex"</span>,
+            <span class="s">"ChatGPT"</span>, <span class="s">"Notion"</span>],
+  <span class="k">"rule"</span>: <span class="s">"숫자는 원자료 그대로"</span>,
+  <span class="k">"status"</span>: <span class="s">"open_to_work"</span>
+}
+<span class="ps">$</span> <span class="cursor" aria-hidden="true"></span></code></pre>
+      </figure>
     </section>
 
     <section class="section" id="case" aria-labelledby="case-title">
-      <p class="eyebrow">대표 사례</p>
+      <p class="eyebrow"><span class="idx">01</span> 대표 사례</p>
       <h2 id="case-title">매장 보고 자동화</h2>
       <div class="flows">
         <div class="flow">
@@ -130,7 +137,7 @@
       </dl>
     </section>
 
-    <section class="section" aria-labelledby="team-title">
+    <section class="section" id="team" aria-labelledby="team-title">
       <h2 id="team-title">AI 팀을 나눠 쓰는 법</h2>
       <p class="lead">한 AI에 다 맡기지 않고, 역할을 나눠 서로 확인하게 합니다.</p>
       <ol class="team">
@@ -141,12 +148,44 @@
       </ol>
     </section>
 
-    <section class="section" aria-labelledby="record-title">
-      <h2 id="record-title">기록</h2>
-      <dl class="projects">
-        <div><dt>AX인재전쟁</dt><dd>W01(삼일PwC 회차) 참가자 2,916명 중 상위 10% · <a href="https://axacademy.ai/axwar/cert/IwlAKic3lLHv-gl4R0S2h9uv" target="_blank" rel="noopener">인증서 보기 ↗</a><a class="cert-thumb" href="https://axacademy.ai/axwar/cert/IwlAKic3lLHv-gl4R0S2h9uv" target="_blank" rel="noopener"><img src="assets/ax-top10-thumb.jpg" alt="AX인재전쟁 온라인 1회차 상위 10% 인증서" width="240" height="300" loading="lazy"></a></dd></div>
-        <div><dt>AI 광고 공모전</dt><dd>2026년 11월 AI로 만든 짧은 광고 영상 출품 · 결과 발표 전</dd></div>
-      </dl>
+    <section class="section" id="contests" aria-labelledby="record-title">
+      <p class="eyebrow"><span class="idx">02</span> 대회 · 공모전</p>
+      <h2 id="record-title"><code class="file">contests.log</code> 기록</h2>
+      <p class="lead">혼자, 온라인으로 낼 수 있는 대회부터 직접 제출하고 있습니다. 결과는 나오는 대로 고칩니다.</p>
+      <ol class="log">
+        <li>
+          <time datetime="2026-12-06">2026-12-06</time>
+          <span class="tag tag-sub">submitted</span>
+          <strong>한전KPS 환경사랑 실천 공모전 · 2편</strong>
+          <span>아이디어 「동네 식당 냉장고 주치의」 + 같은 주제의 AI 포스터</span>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2026-12-02</time>
+          <span class="tag tag-sub">submitted</span>
+          <strong>2026 국가시범도시 AI 아이디어 공모전</strong>
+          <span>「내일 손님 예보」 · 도시 데이터로 상권 수요를 미리 보는 아이디어 · 12/3 검토 뒤 보강해 다시 저장</span>
+        </li>
+        <li>
+          <time datetime="2026-12-02">2026-12-02</time>
+          <span class="tag tag-sub">submitted</span>
+          <strong>한전KPS AI 안전지원 아이디어 공모</strong>
+          <span>「오늘의 안전 브리핑 AI」 · 아차사고를 다음 작업 전 안전 회의에 반영하는 보조 도구</span>
+        </li>
+        <li>
+          <time datetime="2026-11-29">2026-11-29</time>
+          <span class="tag tag-wait">pending</span>
+          <strong>매경 AI 광고 공모전 · 숏폼</strong>
+          <span>AI로 만든 짧은 연금 광고 영상 출품 · 결과 발표 예정 12/16</span>
+        </li>
+        <li>
+          <time datetime="2026-11">2026-11</time>
+          <span class="tag tag-ok">top 10%</span>
+          <strong>AX인재전쟁 W01 (삼일PwC 회차)</strong>
+          <span>참가자 2,916명 중 상위 10% · 면접 대상(상위 40명)에는 들지 못함 · <a href="https://axacademy.ai/axwar/cert/IwlAKic3lLHv-gl4R0S2h9uv" target="_blank" rel="noopener">인증서 보기 ↗</a></span>
+          <a class="cert-thumb" href="https://axacademy.ai/axwar/cert/IwlAKic3lLHv-gl4R0S2h9uv" target="_blank" rel="noopener"><img src="assets/ax-top10-thumb.jpg" alt="AX인재전쟁 온라인 1회차 상위 10% 인증서" width="240" height="300" loading="lazy"></a>
+        </li>
+      </ol>
+      <p class="day-note">대회마다 접수 방식이 달라, 제출 직후 완료 화면 문구와 접수번호를 캘린더에 남겨 두고 마감 전에 다시 확인합니다.</p>
     </section>
 
     <section class="section" aria-labelledby="division-title">
@@ -175,13 +214,13 @@
     </section>
   </main>
 
-  <footer class="footer shell">
+  <footer class="footer shell" id="contact">
     <p>2026년 9월부터 거의 매일 GitHub에 작업 기록을 남기고 있습니다.</p>
     <div class="contact">
       <a href="mailto:omanimusic@gmail.com">omanimusic@gmail.com <span aria-hidden="true">✉</span></a>
       <a href="https://github.com/yeongman-builds">github.com/yeongman-builds <span aria-hidden="true">↗</span></a>
     </div>
-    <p>이 페이지도 AI(Codex·Claude)와 함께 만들었습니다.</p>
+    <p>이 페이지도 AI(Codex·Claude)와 함께 만들었습니다. <code class="stamp">updated 2026-12-13</code></p>
   </footer>
 </body>
 </html>
