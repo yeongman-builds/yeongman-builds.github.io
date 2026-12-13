@@ -497,3 +497,18 @@ dd { color: var(--muted); }
 .nav { font-family: inherit; font-weight: 600; }
 .open { font-family: inherit; }
 @media (min-width: 43rem) { .prop-grid { grid-template-columns: 1fr 1fr; } }
+/* built things */
+.repos { display: grid; gap: .75rem; margin: 0; padding: 0; list-style: none; }
+.repo { display: grid; gap: .45rem; align-content: start; padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: .55rem; background: var(--background); box-shadow: var(--lift); }
+.repo > p:not(.repo-head):not(.stat):not(.repo-meta) { color: var(--muted); font-size: .92rem; }
+.repo-head { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; }
+.repo-name { color: var(--blue-dark); font-family: var(--mono); font-size: .9rem; font-weight: 700; word-break: break-all; }
+.lang, .lic { padding: 0 .4rem; border: 1px solid var(--line); border-radius: 1rem; color: var(--muted); font-size: .7rem; }
+.lang::before { display: inline-block; width: .5rem; height: .5rem; margin-right: .3rem; border-radius: 50%; content: ""; }
+.lang-py::before { background: #3572a5; } .lang-js::before { background: #e3c84b; }
+.cmd { margin: 0; padding: .5rem .7rem; overflow-x: auto; border-radius: .35rem; background: var(--surface); border: 1px solid var(--line); font-family: var(--mono); font-size: .72rem; }
+.stat { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; font-family: var(--mono); font-size: .82rem; color: var(--muted); }
+.stat strong { color: #1f7a4d; }
+.repo-meta { color: var(--muted); font-size: .8rem; }
+.repo-link { justify-self: start; color: var(--blue-dark); font-size: .875rem; font-weight: 700; text-underline-offset: .25em; }
+@media (min-width: 43rem) { .repos { grid-template-columns: repeat(3, 1fr); } }

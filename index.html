@@ -14,7 +14,7 @@
       <a href="#case">사례</a>
       <a href="#contests">대회</a>
       <a href="#proposal">제안</a>
-      <a href="#team">AI 활용</a>
+      <a href="#built">만든 것</a>
       <a href="#contact">연락</a>
     </nav>
   </header>
@@ -210,6 +210,34 @@
         </div>
       </figure>
       <p class="day-note">참가자의 제출 여부에 대한 불안과 운영진이 받는 반복적인 접수 확인 문의가 줄어들 것으로 기대합니다.</p>
+    </section>
+    <section class="section" id="built" aria-labelledby="built-title">
+      <p class="eyebrow"><span class="idx">04</span> 직접 만든 것</p>
+      <h2 id="built-title">공개 저장소에서 바로 돌려 볼 수 있는 것</h2>
+      <p class="lead">AI와 함께 만들었고, 실행 결과는 다시 돌려서 확인했습니다(2026-12-13). 데이터는 모두 예시입니다.</p>
+      <ul class="repos">
+        <li class="repo">
+          <p class="repo-head"><span class="repo-name">hwpx-form-filler</span><span class="lang lang-py">Python</span><span class="lic">MIT</span></p>
+          <p>한글(.hwpx) 신청서의 표 칸을 JSON 파일 하나로 채우는 스크립트. 같은 서식을 여러 번 채울 때 한글 프로그램 없이 씁니다.</p>
+          <pre class="cmd"><code>python hwpx_fill.py fill form.hwpx filled.hwpx spec.json</code></pre>
+          <p class="repo-meta">추가 설치 없음 · 원래 글꼴·표 모양 유지 · 테스트 포함</p>
+          <a class="repo-link" href="https://github.com/yeongman-builds/hwpx-form-filler" target="_blank" rel="noopener">저장소 보기 ↗</a>
+        </li>
+        <li class="repo">
+          <p class="repo-head"><span class="repo-name">korean-help-center-retrieval</span><span class="lang lang-js">JavaScript</span></p>
+          <p>띄어쓰기·조사가 달라도 고객지원 문서를 찾는지 두 방식을 비교한 실험. 가상 문서 11개, 가상 질문 16개.</p>
+          <p class="stat"><span>단어 단위 3/13</span><span class="arrow" aria-hidden="true">→</span><strong>두 글자 단위 12/13</strong></p>
+          <p class="repo-meta">못 찾은 질문과 잘못 찾은 질문도 결과에 그대로 남겼습니다.</p>
+          <a class="repo-link" href="https://github.com/yeongman-builds/learning-log/tree/main/experiments/korean-help-center-retrieval" target="_blank" rel="noopener">실험 보기 ↗</a>
+        </li>
+        <li class="repo">
+          <p class="repo-head"><span class="repo-name">inventory-receipt-check</span><span class="lang lang-js">JavaScript</span></p>
+          <p>재고 부족 알림을 발주가 아니라 실제 입고 기준으로 풀어야 하는 이유를 가상 사례로 확인한 실험.</p>
+          <p class="stat"><strong>가상 사례 10/10 통과</strong></p>
+          <p class="repo-meta">같은 입고 기록 재처리, 기준 시각, 확인 보류 사례 포함 · 현장 검증은 아님</p>
+          <a class="repo-link" href="https://github.com/yeongman-builds/learning-log/tree/main/experiments/inventory-receipt-check" target="_blank" rel="noopener">실험 보기 ↗</a>
+        </li>
+      </ul>
     </section>
     <section class="section" aria-labelledby="projects-title">
       <h2 id="projects-title">다른 작업</h2>
